@@ -1,0 +1,13 @@
+.cursor {
+  position: fixed;
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  background-color: light-dark(red, white);
+  transform: translate(-50%, -50%);
+  transform-origin: top left;
+}
+
+.click {
+  scale: 0.8;
+}

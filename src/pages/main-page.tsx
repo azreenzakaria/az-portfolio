@@ -5,6 +5,7 @@ import HomeSection from "./sections/home-sec";
 import ExperienceSection from "./sections/exp-sec";
 import SkillSection from "./sections/skill-sec";
 import ProjectSection from "./sections/project-sec";
+import Cursor from "../shared/components/cursor/cursor";
 
 const MainPage = () => {
   // Need to debug this, why it printing twice
@@ -22,6 +23,7 @@ const MainPage = () => {
 
   return (
     <div className="main">
+      <Cursor />
       {navigationMenu}
 
       <HomeSection sectionRef={sectionRef.home} />
